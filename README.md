@@ -1,16 +1,15 @@
 # EXPERIMENT 4
-# ASSET-ORIENTED RISK ASSESSMENT OF STORAGE ASSETS IN AWS AND AZURE
+# ASSET-ORIENTED RISK ASSESSMENT OF STORAGE ASSETS IN AWS
 
 ## OBJECTIVE
 
-To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify possible vulnerabilities and threats, and assess their likelihood, impact, and risk level.
+To identify storage assets in AWS S3 identify possible vulnerabilities and threats, and assess their likelihood, impact, and risk level.
 
 ---
 
 ## SOFTWARE / CLOUD SERVICES REQUIRED
 
 - AWS Account
-- Microsoft Azure Account
 - Web Browser
 - Internet Connection
 
@@ -19,7 +18,6 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 | Cloud Platform | Storage Service |
 |---|---|
 | AWS | Amazon S3 |
-| Microsoft Azure | Azure Blob Storage |
 
 ---
 
@@ -170,167 +168,7 @@ After checking the S3 configuration, identify possible vulnerabilities and threa
 
 ---
 
-# PART C — MICROSOFT AZURE BLOB STORAGE
-
-## STEP 9: LOGIN TO AZURE
-
-1. Open the Azure Portal.
-2. Sign in using your Microsoft Azure account.
-3. Search for Storage Accounts.
-4. Select Storage Accounts.
-
-## STEP 10: CREATE A STORAGE ACCOUNT
-
-If you do not already have a Storage Account:
-
-1. Click Create.
-2. Select your available Subscription.
-3. Select or create a Resource Group.
-4. Enter a unique Storage Account name.
-5. Select an appropriate Region.
-6. Keep the recommended/default performance and redundancy settings unless instructed otherwise.
-7. Review the configuration.
-8. Click Create.
-9. Wait until deployment is completed.
-10. Click Go to Resource.
-
-**Screenshot:** Successfully Created Storage Account
-
-**Important:** Use only the resources required for this experiment and delete them later if they are no longer required, especially if the subscription can incur charges.
-
-## STEP 11: CHECK AZURE STORAGE CONFIGURATION
-
-Open the newly created Storage Account.
-
-Navigate to:
-
-**Settings → Configuration**
-
-Locate:
-
-**Allow Blob Anonymous Access**
-
-Record whether it is:
-- Enabled
-- Disabled
-
-**Security Purpose:**
-
-Anonymous access can allow users to access blob data without authentication.
-
-For a normal secure configuration, anonymous access should generally be disabled unless specifically required.
-
-**Screenshot:** Allow Blob Anonymous Access
-
-## STEP 12: CHECK ENCRYPTION
-
-Inside the Storage Account, locate the Encryption settings.
-
-Record:
-- Encryption Status
-- Key Management Configuration
-
-**Security Purpose:**
-
-Azure Storage provides encryption at rest for stored data.
-
-**Screenshot:** Encryption Settings
-
-## STEP 13: CHECK DATA PROTECTION
-
-Open:
-
-**Data Protection**
-
-Check the available options:
-
-- Blob Soft Delete
-- Container Soft Delete
-- Blob Versioning
-- Point-in-Time Recovery (where available)
-
-Record whether the relevant protection mechanisms are Enabled or Disabled.
-
-**Security Purpose:**
-
-Data protection features help recover data after accidental deletion or modification.
-
-**Screenshot:** Data Protection Settings
-
-## STEP 14: CHECK ACCESS CONTROL
-
-Go to:
-
-**Access Control (IAM)**
-
-Review the assigned roles.
-
-Look for excessive permissions such as unnecessary:
-
-- Owner
-- Contributor
-- Storage-related Administrative Permissions
-
-**Security Principle:**
-
-Use Least Privilege. Users should receive only the permissions required to perform their tasks.
-
-**Screenshot:** Access Control (IAM)
-
-## STEP 15: CHECK NETWORKING
-
-Go to:
-
-**Networking**
-
-Check how the Storage Account can be accessed.
-
-Record whether access is allowed through:
-
-- Public Networks
-- Selected Networks
-- Private Endpoints (if configured)
-
-**Security Consideration:**
-
-Unrestricted network access can increase the attack surface.
-
-**Screenshot:** Networking Configuration
-
----
-
-# PART D — AZURE RISK ASSESSMENT
-
-Prepare the following table using the actual configuration observed.
-
-### Azure Risk Assessment Table
-
-| Asset | Vulnerability | Threat | Likelihood | Impact | Risk Score | Risk Level | Recommended Mitigation |
-|---|---|---|---|---|---|---|---|
-| Azure Blob Storage | Anonymous Access Enabled | Unauthorized Data Access | 4 | 5 | 20 | Critical | Disable Anonymous Access |
-| Azure Storage | Data Protection Disabled | Permanent Data Loss | 3 | 4 | 12 | High | Enable Appropriate Protection |
-| Azure Storage | Excessive Permissions | Unauthorized Modification | 3 | 4 | 12 | High | Apply Least Privilege |
-| Azure Storage | Unrestricted Network Access | External Attack/Access | 3 | 4 | 12 | High | Restrict Network Access |
-
-**Note:** Students must use their actual Azure configuration while preparing the final risk assessment table.
-
----
-
-# PART E — COMPARISON OF AWS AND AZURE
-
-| Security Control | AWS S3 | Azure Blob Storage |
-|---|---|---|
-| Public Access Control | Block Public Access | Anonymous Access Control |
-| Encryption | SSE-S3 / SSE-KMS | Azure Storage Encryption |
-| Versioning | S3 Versioning | Blob Versioning |
-| Data Recovery | Versioning / Other Controls | Soft Delete / Versioning |
-| Access Control | IAM / Bucket Policies | RBAC / Access Policies |
-| Logging / Monitoring | S3 Logging / Cloud Monitoring | Azure Monitoring / Logging |
-| Network Security | Bucket / Network Controls | Storage Networking / Private Endpoints |
-
----
-
-# PART F — FINAL RISK SUMMARY
+# PART C — FINAL RISK SUMMARY
 
 The following table summarizes the major risks identified during the assessment.
 
@@ -338,40 +176,8 @@ The following table summarizes the major risks identified during the assessment.
 |---|---|---|---|
 | AWS S3 Bucket | Versioning Disabled | High | Enable Versioning |
 | AWS S3 Bucket | Logging Disabled | Medium | Enable Appropriate Logging |
-| Azure Blob Storage | Anonymous Access Enabled | Critical | Disable Anonymous Access |
-| Azure Blob Storage | Data Protection Disabled | High | Enable Protection Mechanisms |
 
 ---
-
-# PART G — SCREENSHOTS TO SUBMIT
-
-## AWS S3
-
-1. S3 Bucket Overview
-2. Block Public Access
-3. Bucket Versioning
-4. Default Encryption
-5. Bucket Policy
-6. Object Ownership / ACL
-7. Server Access Logging
-
-## Microsoft Azure
-
-8. Storage Account Overview
-9. Anonymous Blob Access
-10. Encryption
-11. Data Protection
-12. Access Control (IAM)
-13. Networking
-
-## Final Results
-
-14. AWS Risk Assessment Table
-15. Azure Risk Assessment Table
-16. AWS vs Azure Comparison
-
----
-
 # RESULT
 
-The storage assets in AWS S3 and Microsoft Azure Blob Storage were identified and analyzed. Various security configurations, vulnerabilities, threats, likelihood, and impacts were evaluated. Risk scores were calculated using the Likelihood × Impact method, and appropriate security mitigation measures were recommended.
+The storage assets in AWS S3 were identified and analyzed. Various security configurations, vulnerabilities, threats, likelihood, and impacts were evaluated. Risk scores were calculated using the Likelihood × Impact method, and appropriate security mitigation measures were recommended.
