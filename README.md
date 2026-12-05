@@ -41,7 +41,9 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
    - AWS Region
    - Number and Type of Objects
 
-**Screenshot:** S3 Bucket Overview
+### Screenshot:
+
+
 
 ## STEP 3: CHECK BLOCK PUBLIC ACCESS
 
