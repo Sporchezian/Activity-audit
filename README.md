@@ -43,6 +43,7 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 
 ### Screenshot:
 
+<img width="1533" height="732" alt="image" src="https://github.com/user-attachments/assets/8f187736-a230-49cc-b0c8-fbd7caa0b840" />
 
 
 ## STEP 3: CHECK BLOCK PUBLIC ACCESS
@@ -56,7 +57,9 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 - ON → Secure configuration.
 - OFF → Potential public-access risk.
 
-**Screenshot:** Block Public Access Settings
+### Screenshot:
+
+<img width="1517" height="726" alt="image" src="https://github.com/user-attachments/assets/8c87770d-4819-4580-a440-2ae8017d3ec5" />
 
 ## STEP 4: CHECK BUCKET VERSIONING
 
@@ -68,7 +71,8 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 
 Versioning helps recover previous versions of objects after accidental deletion or modification.
 
-**Screenshot:** Bucket Versioning
+### Screenshot: Bucket Versioning
+<img width="1510" height="726" alt="image" src="https://github.com/user-attachments/assets/0212ea28-74d4-451d-aec5-1039ea615ad8" />
 
 ## STEP 5: CHECK DEFAULT ENCRYPTION
 
@@ -85,7 +89,8 @@ Versioning helps recover previous versions of objects after accidental deletion 
 
 Encryption protects stored data from unauthorized disclosure.
 
-**Screenshot:** Default Encryption
+### Screenshot: Default Encryption
+<img width="1516" height="727" alt="image" src="https://github.com/user-attachments/assets/6d7771ce-cee3-4414-b3e0-c69c3b135a31" />
 
 ## STEP 6: CHECK BUCKET POLICY
 
@@ -99,7 +104,8 @@ Encryption protects stored data from unauthorized disclosure.
 
 **Note:** A missing bucket policy is not automatically a vulnerability. Access may be controlled through IAM and other AWS security mechanisms.
 
-**Screenshot:** Bucket Policy Section
+### Screenshot: Bucket Policy Section
+<img width="1516" height="725" alt="image" src="https://github.com/user-attachments/assets/aa59922d-ddc8-483c-88ab-e005ae81a0cf" />
 
 ## STEP 7: CHECK OBJECT OWNERSHIP AND ACL
 
@@ -115,7 +121,8 @@ This means:
 - Objects are owned by the bucket owner.
 - Access is controlled using policies.
 
-**Screenshot:** Object Ownership
+### Screenshot: Object Ownership
+<img width="1531" height="862" alt="image" src="https://github.com/user-attachments/assets/68668cfc-18a9-41e0-a994-389e44c24da6" />
 
 ## STEP 8: CHECK SERVER ACCESS LOGGING
 
@@ -127,7 +134,8 @@ This means:
 
 Logging helps investigate suspicious or unauthorized access to the bucket.
 
-**Screenshot:** Server Access Logging
+### Screenshot: Server Access Logging
+<img width="1535" height="730" alt="image" src="https://github.com/user-attachments/assets/1aa5816b-d37e-4716-98dc-939e43822d4b" />
 
 ---
 
